@@ -1,0 +1,26 @@
+
+{
+  "name": "NurTech IT Solution",
+  "short_name": "NurTech",
+  "description": "ডিজিটাল অ্যাকাউন্টিং এবং বিজনেস ম্যানেজমেন্ট সফটওয়্যার",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "categories": ["finance", "business"],
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2830/2830305.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2830/2830305.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+
+{
+  "name": "NurTech IT Solution",
+  "description": "NurTech IT Solution একটি সম্পূর্ণ বাংলা অ্যাকাউন্টিং সফটওয়্যার যা ছোট ব্যবসার বিক্রয়, ব্যয়, ঋণ, বেতন এবং সঞ্চয় পরিচালনা করতে সহায়তা করে।",
+  "androidPackage": "com.nurtech.accounting",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
